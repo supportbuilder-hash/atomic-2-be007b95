@@ -1,0 +1,70 @@
+{
+  "brand": {
+    "name": "ГЛОБАЛЬНЫЕ РЕСУРСЫ",
+    "tagline": "库尔勒香梨产地直供 · 42亩果园诚意出租 · 内地水果基地首选",
+    "logoUrl": null
+  },
+  "navLinks": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "orchard_intro",
+      "href": "#orchard-intro"
+    },
+    {
+      "key": "location_map",
+      "href": "#location-map"
+    },
+    {
+      "key": "orchard_specs",
+      "href": "#orchard-specs"
+    },
+    {
+      "key": "advantages",
+      "href": "#advantages"
+    },
+    {
+      "key": "oem",
+      "href": "#oem-cooperation"
+    },
+    {
+      "key": "contact_form",
+      "href": "#contact-form"
+    }
+  ],
+  "primaryCta": {
+    "key": "primary",
+    "href": "#contact-form"
+  },
+  "footerColumns": [
+    {
+      "key": "orchard",
+      "links": [
+        { "key": "intro", "href": "#orchard-intro" },
+        { "key": "specs", "href": "#orchard-specs" }
+      ]
+    },
+    {
+      "key": "cooperation",
+      "links": [
+        { "key": "advantages", "href": "#advantages" },
+        { "key": "oem", "href": "#oem-cooperation" }
+      ]
+    },
+    {
+      "key": "contact",
+      "links": [
+        { "key": "form", "href": "#contact-form" },
+        { "key": "location", "href": "#location-map" }
+      ]
+    }
+  ],
+  "socialLinks": [],
+  "motion": {
+    "intensity": 7
+  },
+  "navbarVariant": "split",
+  "footerVariant": "columns"
+}

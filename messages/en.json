@@ -1,0 +1,200 @@
+{
+  "nav": {
+    "home": "首页",
+    "orchard_intro": "果园介绍",
+    "location_map": "位置分布",
+    "orchard_specs": "园区规格",
+    "advantages": "合作优势",
+    "oem": "OEM合作",
+    "contact_form": "联系我们"
+  },
+  "cta": {
+    "primary": "立即咨询租赁"
+  },
+  "footer": {
+    "tagline": "库尔勒香梨产地直供 · 42亩果园诚意出租 · 内地水果基地首选",
+    "rights": "All rights reserved.",
+    "columns": {
+      "orchard": "果园信息",
+      "cooperation": "合作方式",
+      "contact": "联系我们"
+    },
+    "links": {
+      "intro": "果园介绍",
+      "specs": "园区规格",
+      "advantages": "合作优势",
+      "oem": "OEM合作",
+      "form": "在线咨询",
+      "location": "位置分布"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "新疆阿克苏 · 库尔勒香梨核心产区",
+      "titleMain": "库尔勒香梨核心产区",
+      "titleAccent": "42亩成熟果园整体出租",
+      "subtitle": "全国仅新疆库尔勒、阿克苏两地可种植正宗库尔勒香梨。果园地处阿克苏一团，树龄成熟、果型饱满，年租金RMB 8万元，可作为内地水果企业新疆直供基地，支持OEM定制品牌。",
+      "primaryCta": "咨询果园出租",
+      "secondaryCta": "了解OEM合作",
+      "stats": [
+        {
+          "value": "42亩",
+          "label": "果园总面积"
+        },
+        {
+          "value": "RMB 8万/年",
+          "label": "整体出租价格"
+        },
+        {
+          "value": "约50公里",
+          "label": "距阿克苏市区车程"
+        },
+        {
+          "value": "全国仅2地",
+          "label": "正宗产区稀缺资源"
+        }
+      ]
+    },
+    "intro": {
+      "eyebrow": "果园介绍",
+      "title": "全国仅两地可种植的正宗库尔勒香梨",
+      "paragraph1": "库尔勒香梨因产地特殊，全国范围内只有两个地方可以种植正宗品种：新疆库尔勒市与新疆阿克苏地区。独特的天山雪水灌溉与干燥气候，造就了香梨皮薄肉脆、香甜多汁的口感，是其他产区无法复制的地理优势。",
+      "paragraph2": "本果园位于阿克苏地区一团，当地素有“天下第一团”之称。果园占地42亩，果树已进入成熟挂果期，现诚意对外整体出租，适合作为内地水果企业布局新疆产区的直供基地。",
+      "badge": "天下第一团 · 阿克苏一团",
+      "imageAlt": "库尔勒香梨树枝头挂满成熟果实"
+    },
+    "location": {
+      "eyebrow": "地理位置",
+      "title": "新疆阿克苏一团，天下第一团",
+      "subtitle": "果园地处阿克苏地区一团，距阿克苏市区约50公里，交通便利，便于实地考察与物流运输。",
+      "items": [
+        {
+          "name": "距阿克苏市区",
+          "distance": "约50公里车程"
+        },
+        {
+          "name": "所在片区",
+          "distance": "阿克苏一团（天下第一团）"
+        },
+        {
+          "name": "园区规模",
+          "distance": "42亩香梨果园"
+        },
+        {
+          "name": "物流条件",
+          "distance": "直达阿克苏市区公路，运输便捷"
+        }
+      ],
+      "imageAlt": "阿克苏新疆乡村道路与果园风光",
+      "note": "具体位置：新疆阿克苏地区一团（天下第一团）香梨种植片区"
+    },
+    "specs": {
+      "eyebrow": "果园规格",
+      "title": "42亩香梨果园核心参数",
+      "subtitle": "果园整体出租，树木已进入成熟挂果期，具体参数如下。",
+      "items": [
+        {
+          "label": "果园面积",
+          "value": "42亩",
+          "description": "整片香梨种植区，树龄成熟、果型饱满"
+        },
+        {
+          "label": "年租金",
+          "value": "RMB 8万元/年",
+          "description": "整体打包出租，价格优势明显"
+        },
+        {
+          "label": "种植品种",
+          "value": "库尔勒香梨",
+          "description": "全国仅库尔勒、阿克苏两地正宗产区"
+        },
+        {
+          "label": "所在片区",
+          "value": "阿克苏一团",
+          "description": "天下第一团，边境团场，土壤与光照条件优越"
+        },
+        {
+          "label": "适用定位",
+          "value": "内地水果新疆基地",
+          "description": "可作为内地水果企业的新疆直供基地"
+        }
+      ]
+    },
+    "advantages": {
+      "eyebrow": "核心优势",
+      "title": "为什么选择这片库尔勒香梨果园",
+      "subtitle": "稀缺产区、成熟果树、整体托管与OEM支持，构成这片果园的核心竞争力。",
+      "items": [
+        {
+          "title": "产区稀缺性",
+          "description": "全国可种植正宗库尔勒香梨的产区仅有库尔勒与阿克苏两地，资源极为稀缺。"
+        },
+        {
+          "title": "光热昼夜温差大",
+          "description": "阿克苏地处天山南麓，光照充足、昼夜温差大，造就香梨香甜多汁的独特品质。"
+        },
+        {
+          "title": "整园托管出租",
+          "description": "42亩果园整体出租，树木已成林挂果，省去前期种植周期与风险。"
+        },
+        {
+          "title": "内地直供基地",
+          "description": "可作为内地水果企业在新疆的直采直供基地，缩短供应链、保证源头品质。"
+        },
+        {
+          "title": "OEM定制包装",
+          "description": "支持按客户品牌进行分选、包装与贴牌发货，打造专属香梨产品线。"
+        },
+        {
+          "title": "长期稳定供应",
+          "description": "果园长期租赁，果品产量稳定，适合长期合作与年度采购规划。"
+        }
+      ]
+    },
+    "oem": {
+      "eyebrow": "OEM合作",
+      "title": "支持贴牌定制，打造专属香梨品牌",
+      "subtitle": "从果园管理到分选包装，可按客户品牌需求完成全流程OEM定制，一手货源直接对接内地市场。",
+      "steps": [
+        {
+          "title": "实地考察",
+          "description": "赴阿克苏一团果园实地查看树况、产量与周边条件，确认合作意向。"
+        },
+        {
+          "title": "签约托管",
+          "description": "签订果园租赁与托管协议，由本地团队负责日常养护与采摘。"
+        },
+        {
+          "title": "分选贴牌",
+          "description": "按客户品牌要求完成分选、包装与贴牌，直接发往内地指定仓库。"
+        }
+      ],
+      "ctaLabel": "联系我们定制OEM方案",
+      "imageAlt": "工人在仓库中分选与包装库尔勒香梨"
+    },
+    "contact": {
+      "eyebrow": "联系我们",
+      "title": "预约实地考察，锁定稀缺产区果园",
+      "subtitle": "填写以下信息，我们会尽快与您联系，安排阿克苏一团果园实地考察与租赁洽谈。",
+      "nameLabel": "姓名",
+      "namePlaceholder": "请输入您的姓名",
+      "emailLabel": "邮箱",
+      "emailPlaceholder": "请输入您的邮箱",
+      "messageLabel": "留言",
+      "messagePlaceholder": "请简单描述您的需求，例如租赁年限、OEM品牌合作意向等",
+      "submitLabel": "提交咨询",
+      "submitting": "提交中...",
+      "successMessage": "感谢您的咨询，我们会尽快通过邮件或微信与您联系。",
+      "emailLabelDetail": "电子邮箱",
+      "emailValue": "globalresources@murena.io",
+      "phoneLabelDetail": "微信 / 电话",
+      "phoneValue": "0086-158-0997-0809（微信同号）",
+      "addressLabelDetail": "果园位置",
+      "addressValue": "新疆阿克苏地区一团（天下第一团），距阿克苏市区约50公里"
+    },
+    "music": {
+      "play": "播放背景音乐",
+      "pause": "暂停背景音乐"
+    }
+  }
+}
